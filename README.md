@@ -43,11 +43,11 @@
 ## 📝 最新のブログ記事
 
 <!-- BLOG-POST-LIST:START -->
+- [AI Agent Harness Build Nightに参加しました ― ArtFreeGuideの「記憶」をNeo4jのライブグラフへ](https://taira-anjo.poohmie.jp/ai-agent-harness-build-night%e3%81%ab%e5%8f%82%e5%8a%a0%e3%81%97%e3%81%be%e3%81%97%e3%81%9f-%e2%80%95-artfreeguide%e3%81%ae%e3%80%8c%e8%a8%98%e6%86%b6%e3%80%8d%e3%82%92neo4j%e3%81%ae%e3%83%a9%e3%82%a4/)
 - [サンナ・マリン氏が語る若者の政治参加「行動こそ希望！」院内集会レポート](https://taira-anjo.poohmie.jp/sanna-marin-diet-youth-20261015/)
 - [西尾市で「斎藤吾郎 夏のアトリエ展」を訪ねて](https://taira-anjo.poohmie.jp/gorosaito-summer-atelier-nishio-2026/)
 - [ブラバント・イノベーション・デイ 東京 2026 参加レポート ― 日本とオランダが切り拓くコンピューティングの未来](https://taira-anjo.poohmie.jp/brabant-innovation-day-2026/)
 - [伊勢でのNode-RED×LINE Botハンズオン参加](https://taira-anjo.poohmie.jp/node-red-line-bot-hands-on-in-ise/)
-- [フランスと日本で考える「愛し方」──関西日仏学館での一夜](https://taira-anjo.poohmie.jp/voix-contemporaines-3-2026/)
 <!-- BLOG-POST-LIST:END -->
 
 ## 🌐 リンク
