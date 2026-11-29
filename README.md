@@ -43,11 +43,11 @@
 ## 📝 最新のブログ記事
 
 <!-- BLOG-POST-LIST:START -->
+- [GDG DevFest Tokyo 2026に参加しました](https://taira-anjo.poohmie.jp/gdg-devfest-tokyo-2026%e3%81%ab%e5%8f%82%e5%8a%a0%e3%81%97%e3%81%be%e3%81%97%e3%81%9f/)
 - [2026年フォーラム・ポーランド会議――クラクフ](https://taira-anjo.poohmie.jp/2026%e5%b9%b4%e3%83%95%e3%82%a9%e3%83%bc%e3%83%a9%e3%83%a0%e3%83%bb%e3%83%9d%e3%83%bc%e3%83%a9%e3%83%b3%e3%83%89%e4%bc%9a%e8%ad%b0%e2%80%95%e2%80%95%e3%82%af%e3%83%a9%e3%82%af%e3%83%95/)
 - [東京の真ん中の別世界 ― ホテル椿山荘東京の庭園](https://taira-anjo.poohmie.jp/%e6%9d%b1%e4%ba%ac%e3%81%ae%e7%9c%9f%e3%82%93%e4%b8%ad%e3%81%ae%e5%88%a5%e4%b8%96%e7%95%8c-%e2%80%95-%e3%83%9b%e3%83%86%e3%83%ab%e6%a4%bf%e5%b1%b1%e8%8d%98%e6%9d%b1%e4%ba%ac%e3%81%ae%e5%ba%ad%e5%9c%92/)
 - [AI Agent Harness Build Nightに参加しました ― ArtFreeGuideの「記憶」をNeo4jのライブグラフへ](https://taira-anjo.poohmie.jp/ai-agent-harness-build-night%e3%81%ab%e5%8f%82%e5%8a%a0%e3%81%97%e3%81%be%e3%81%97%e3%81%9f-%e2%80%95-artfreeguide%e3%81%ae%e3%80%8c%e8%a8%98%e6%86%b6%e3%80%8d%e3%82%92neo4j%e3%81%ae%e3%83%a9%e3%82%a4/)
 - [サンナ・マリン氏が語る若者の政治参加「行動こそ希望！」院内集会レポート](https://taira-anjo.poohmie.jp/sanna-marin-diet-youth-20261015/)
-- [西尾市で「斎藤吾郎 夏のアトリエ展」を訪ねて](https://taira-anjo.poohmie.jp/gorosaito-summer-atelier-nishio-2026/)
 <!-- BLOG-POST-LIST:END -->
 
 ## 🌐 リンク
