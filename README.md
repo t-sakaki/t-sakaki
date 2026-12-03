@@ -43,11 +43,11 @@
 ## 📝 最新のブログ記事
 
 <!-- BLOG-POST-LIST:START -->
-- [市民の側にもAIの目を — Civic Lensの意義](https://taira-anjo.poohmie.jp/%e5%b8%82%e6%b0%91%e3%81%ae%e5%81%b4%e3%81%ab%e3%82%82ai%e3%81%ae%e7%9b%ae%e3%82%92-civic-lens%e3%81%ae%e6%84%8f%e7%be%a9/)
+- [丸の内のクリスマスマーケットでひと休み](https://taira-anjo.poohmie.jp/marunouchi-christmas-market-2026/)
+- [市民にAIの目を — Civic Lensの意義](https://taira-anjo.poohmie.jp/civic-lens-agentic-ai-bunkasai/)
 - [Advancing AI World Tour Japanに参加しました](https://taira-anjo.poohmie.jp/advancing-ai-world-tour-japan/)
 - [GDG DevFest Tokyo 2026に参加しました](https://taira-anjo.poohmie.jp/gdg-devfest-tokyo-2026%e3%81%ab%e5%8f%82%e5%8a%a0%e3%81%97%e3%81%be%e3%81%97%e3%81%9f/)
 - [2026年フォーラム・ポーランド会議――クラクフ](https://taira-anjo.poohmie.jp/2026%e5%b9%b4%e3%83%95%e3%82%a9%e3%83%bc%e3%83%a9%e3%83%a0%e3%83%bb%e3%83%9d%e3%83%bc%e3%83%a9%e3%83%b3%e3%83%89%e4%bc%9a%e8%ad%b0%e2%80%95%e2%80%95%e3%82%af%e3%83%a9%e3%82%af%e3%83%95/)
-- [東京の真ん中の別世界 ― ホテル椿山荘東京の庭園](https://taira-anjo.poohmie.jp/%e6%9d%b1%e4%ba%ac%e3%81%ae%e7%9c%9f%e3%82%93%e4%b8%ad%e3%81%ae%e5%88%a5%e4%b8%96%e7%95%8c-%e2%80%95-%e3%83%9b%e3%83%86%e3%83%ab%e6%a4%bf%e5%b1%b1%e8%8d%98%e6%9d%b1%e4%ba%ac%e3%81%ae%e5%ba%ad%e5%9c%92/)
 <!-- BLOG-POST-LIST:END -->
 
 ## 🌐 リンク
