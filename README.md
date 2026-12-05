@@ -43,11 +43,11 @@
 ## 📝 最新のブログ記事
 
 <!-- BLOG-POST-LIST:START -->
+- [国連大学で「水の破産」を聴いてきました](https://taira-anjo.poohmie.jp/water-bankruptcy-unu-forum/)
 - [丸の内のクリスマスマーケットでひと休み](https://taira-anjo.poohmie.jp/marunouchi-christmas-market-2026/)
 - [市民にAIの目を — Civic Lensの意義](https://taira-anjo.poohmie.jp/civic-lens-agentic-ai-bunkasai/)
 - [Advancing AI World Tour Japanに参加しました](https://taira-anjo.poohmie.jp/advancing-ai-world-tour-japan/)
-- [GDG DevFest Tokyo 2026に参加しました](https://taira-anjo.poohmie.jp/gdg-devfest-tokyo-2026%e3%81%ab%e5%8f%82%e5%8a%a0%e3%81%97%e3%81%be%e3%81%97%e3%81%9f/)
-- [2026年フォーラム・ポーランド会議――クラクフ](https://taira-anjo.poohmie.jp/2026%e5%b9%b4%e3%83%95%e3%82%a9%e3%83%bc%e3%83%a9%e3%83%a0%e3%83%bb%e3%83%9d%e3%83%bc%e3%83%a9%e3%83%b3%e3%83%89%e4%bc%9a%e8%ad%b0%e2%80%95%e2%80%95%e3%82%af%e3%83%a9%e3%82%af%e3%83%95/)
+- [GDG DevFest Tokyo 2026に参加しました](https://taira-anjo.poohmie.jp/gdg-devfest-tokyo-2026/)
 <!-- BLOG-POST-LIST:END -->
 
 ## 🌐 リンク
